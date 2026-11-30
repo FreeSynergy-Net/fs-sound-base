@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=FS Arcade
+Comment=Test overlay on fs-minimal: three sounds from the uisfx pack "arcade" (CC0-1.0) and one disabled sound.
+Inherits=fs-minimal
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

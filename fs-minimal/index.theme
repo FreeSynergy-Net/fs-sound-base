@@ -1,0 +1,7 @@
+[Sound Theme]
+Name=FS Minimal
+Comment=Small neutral UI sound set. Audio from the uisfx pack "minimal" (CC0-1.0), renamed to freedesktop sound names, converted to Vorbis.
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo
