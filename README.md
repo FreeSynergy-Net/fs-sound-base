@@ -1,4 +1,4 @@
-# fs-sounds
+# fs-sound-base
 
 Small data repo of freedesktop-style sound themes (Sound Theme Specification) for FreeSynergy. One folder per set; sets stack through `Inherits=`.
 
