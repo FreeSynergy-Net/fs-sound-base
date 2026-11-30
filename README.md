@@ -9,7 +9,8 @@ Small data repo of freedesktop-style sound themes (Sound Theme Specification) fo
 
 ## Source and license
 - Audio: uisfx, https://github.com/romainsimon/uisfx (head `9950fe66f993a6660dab9c2651dcbcd899ffd83b`), packages `minimal` and `arcade`; CC0-1.0 (attribution appreciated, we give it). See `LICENSE-AUDIO`.
-- LICENSE: CC0-1.0 for the sounds.
+- Sounds: CC0-1.0, see `LICENSE-AUDIO` (applies to all `fs-*/stereo/*.oga`).
+- `tools/` (scripts, `map.tsv`): MIT OR Apache-2.0 like fs-components, see `LICENSE-MIT` and `LICENSE-APACHE`.
 - Assembled and converted with AI assistance (Claude); files converted from Opus to Vorbis, unchanged otherwise (no gain change; mono/stereo kept).
 - Reproduce: `tools/convert.sh <uisfx>/packages/uisfx/sounds` (ffmpeg with libvorbis, `-q:a 4`; table in `tools/map.tsv`).
 
@@ -39,3 +40,7 @@ Small data repo of freedesktop-style sound themes (Sound Theme Specification) fo
 | fs-arcade | stereo/message-new-instant.oga | arcade/receive.ogg | receive |
 | fs-arcade | stereo/item-selected.oga | arcade/select.ogg | select |
 | fs-arcade | stereo/expander-toggle-off.disabled | (none) | disables inherited sound |
+
+## Known limits
+- Loudness is not normalised between sounds (no gain change); needs a step before a real set.
+- `tools/check.sh` (11 lines) is throwaway; the check will become a Rust tool (card), not extended in shell.
