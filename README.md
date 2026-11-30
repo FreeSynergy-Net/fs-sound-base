@@ -8,7 +8,7 @@ Small data repo of freedesktop-style sound themes (Sound Theme Specification) fo
 - `fs-arcade/stereo/expander-toggle-off.disabled` (0 bytes) switches off the inherited collapse sound.
 
 ## Source and license
-- Audio: uisfx, https://github.com/ (local checkout, head `9950fe66f993a6660dab9c2651dcbcd899ffd83b`), packages `minimal` and `arcade`; CC0-1.0 (attribution appreciated, we give it). See `LICENSE-AUDIO`.
+- Audio: uisfx, https://github.com/romainsimon/uisfx (head `9950fe66f993a6660dab9c2651dcbcd899ffd83b`), packages `minimal` and `arcade`; CC0-1.0 (attribution appreciated, we give it). See `LICENSE-AUDIO`.
 - LICENSE: CC0-1.0 for the sounds.
 - Assembled and converted with AI assistance (Claude); files converted from Opus to Vorbis, unchanged otherwise (no gain change; mono/stereo kept).
 - Reproduce: `tools/convert.sh <uisfx>/packages/uisfx/sounds` (ffmpeg with libvorbis, `-q:a 4`; table in `tools/map.tsv`).
